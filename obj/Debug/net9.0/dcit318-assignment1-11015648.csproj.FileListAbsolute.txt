@@ -12,3 +12,4 @@ C:\Users\User\318-Ass1\dcit318-assignment1-11015648\obj\Debug\net9.0\refint\dcit
 C:\Users\User\318-Ass1\dcit318-assignment1-11015648\obj\Debug\net9.0\dcit318-assignment1-11015648.pdb
 C:\Users\User\318-Ass1\dcit318-assignment1-11015648\obj\Debug\net9.0\dcit318-assignment1-11015648.genruntimeconfig.cache
 C:\Users\User\318-Ass1\dcit318-assignment1-11015648\obj\Debug\net9.0\ref\dcit318-assignment1-11015648.dll
+C:\Users\User\318-Ass1\dcit318-assignment1-11015648\obj\Debug\net9.0\dcit318-assignment1-11015648.sourcelink.json
